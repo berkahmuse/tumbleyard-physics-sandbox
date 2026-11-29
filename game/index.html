@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TUMBLEYARD — Junkyard Physics Sandbox</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header id="topbar">
+  <div class="brand">🏗️ <strong>TUMBLEYARD</strong> <span class="tag">junkyard physics sandbox</span></div>
+  <div class="challenge-box">
+    <select id="challenge-select" aria-label="Challenge"></select>
+    <div class="challenge-info">
+      <div id="challenge-title">Topple the Tower</div>
+      <div id="challenge-blurb"></div>
+      <div class="progress"><div id="challenge-bar"></div></div>
+      <div class="challenge-meta"><span id="challenge-pct">0%</span><span id="challenge-stars">☆☆☆</span></div>
+    </div>
+  </div>
+  <div class="score-box">
+    <div id="score">Build, break, rebuild.</div>
+    <div id="parts">0 parts · 60 fps</div>
+  </div>
+</header>
+
+<main id="stage">
+  <aside id="toolbar" aria-label="Build tools"></aside>
+  <div id="canvas-wrap">
+    <canvas id="game" aria-label="Tumbleyard physics sandbox: build with parts, knock things down, complete challenges"></canvas>
+    <div id="shot-badge">STAGED SHOT — press Play to take over</div>
+    <div id="toast" role="status"></div>
+  </div>
+  <aside id="side">
+    <div class="panel">
+      <h2>Material</h2>
+      <div id="materials"></div>
+      <p class="hint">Wood is light and grippy. Metal is heavy and slick. Rubber bounces. Stone crushes.</p>
+    </div>
+    <div class="panel">
+      <h2>World</h2>
+      <label class="slider">Gravity <input id="gravity" type="range" min="0" max="1960" value="980" step="20"> <span id="gravity-val">1.0g</span></label>
+      <label class="slider">Speed <input id="speed" type="range" min="0.25" max="2" value="1" step="0.25"> <span id="speed-val">1.0×</span></label>
+      <div class="btn-row">
+        <button id="btn-pause">⏸ Pause</button>
+        <button id="btn-step">⏭ Step</button>
+      </div>
+      <div class="btn-row">
+        <button id="btn-clear">🧹 Clear</button>
+        <button id="btn-reset">↺ Reset scene</button>
+      </div>
+      <button id="btn-sound">🔊 Sound on</button>
+      <p class="hint">Keys: 1–9, 0 tools · Space pause · C clear · R reset · hold W for wind.</p>
+    </div>
+    <div class="panel">
+      <h2>How to play</h2>
+      <p class="hint">Pick a tool, click and drag to place parts. Weld planks into bridges, hang a wrecking ball from a rope, drop a bomb when it all goes wrong. Finish the challenge for ★★★.</p>
+    </div>
+  </aside>
+</main>
+
+<footer id="statusbar"><span id="status">Build, break, rebuild.</span><span class="credit">TUMBLEYARD — an original physics sandbox · no assets, no network</span></footer>
+
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
