@@ -1,8 +1,10 @@
 # TUMBLEYARD — Junkyard Physics Sandbox
 
-[![make.fun](https://make.fun/badge/best-physics-sandbox-game-20261129-0300.svg)](https://make.fun/c/best-physics-sandbox-game-20261129-0300)
+[![make.fun competition](https://make.fun/badge/best-physics-sandbox-game-20261129-0300.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300)
+[![make.fun rank](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/berkahmuse/tumbleyard-physics-sandbox/rank.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300)
+[![make.fun reward](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/berkahmuse/tumbleyard-physics-sandbox/reward.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300)
 
-A complete, original 2D physics sandbox game for the [make.fun best physics sandbox game competition](https://make.fun/c/best-physics-sandbox-game-20261129-0300). Build contraptions from parts in a junkyard, then break them — on purpose.
+A complete, original 2D physics sandbox game for the [make.fun best physics sandbox game competition](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300). Build contraptions from parts in a junkyard, then break them — on purpose.
 
 ## Play it
 
